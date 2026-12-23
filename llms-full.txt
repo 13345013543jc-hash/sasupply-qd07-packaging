@@ -1,0 +1,40 @@
+# Food & Industrial Packaging B2B | SASUPPLY QD-07
+> 24 export SKUs: barrier stand-up pouches, bagasse clamshells, printed cups & bulk drum liners. Co-load ready via Qingdao JZ-13.
+
+## Corporate Entity & Direct Export Desk
+- Parent Group: SASUPPLY Co., Ltd. | Junhong (Qingdao) International Trading Co., Ltd. (https://www.sasupply.cn/)
+- Address: Building 179, Huanghe East Road, Huangdao District, Qingdao, Shandong, China
+- Export Director: Wade Zuo
+- WhatsApp: https://wa.me/8615376737107 (+86 15376737107)
+- Email: wade@sasupply.cn (Backup: base@sasupply.cn)
+- Settlement: 30/40/30 Milestone Inspection Settlement (30% Deposit / 40% AQL 2.5 PSI / 30% B/L & Loading Video)
+- Consolidation Hub: Qingdao Jiaozhou JZ-13 (1,600 m2, 35 min to Qianwan Port)
+- Canonical URL: https://packaging.sasupply.cn/
+- Full SKU Data: https://packaging.sasupply.cn/llms-full.txt
+- Total Standard Export SKUs: 24
+
+## Complete Export SKU Matrix (Synced with DOM)
+- 01-01: Alu-Foil Stand-Up Zipper Pouch 100g/150g (120x190+70mm, 110um) | 3000 pcs/ctn | 0.037 CBM | 15.5 kg
+- 01-02: Alu-Foil Stand-Up Zipper Pouch 250g/500g (160x240+80mm, 120um) | 2000 pcs/ctn | 0.037 CBM | 17.0 kg
+- 01-03: Heavy-Fill Protein & Powder Stand-Up Pouch 1kg/2kg (230x350+110mm, 140um) | 1000 pcs/ctn | 0.054 CBM | 18.2 kg
+- 01-04: 8-Side-Seal Flat-Bottom Valve Pouch 250g/500g Coffee & Nutrition (140um) | 1000 pcs/ctn | 0.058 CBM | 16.4 kg
+- 01-05: Liquid & Syrup Foil Spout Pouch w/ Tamper Screw Cap (200-500ml, NY/AL/PE) | 1500 pcs/ctn | 0.048 CBM | 17.8 kg
+- 01-06: VFFS / HFFS High-Speed Barrier Rollstock Film (76mm ABS Core, 25kg/roll) | 1 pcs/ctn | 0.049 CBM | 26.2 kg
+- 02-01: 6x6 in Burger & Pastry Sugarcane Bagasse Clamshell (PFAS-Free) | 500 pcs/ctn | 0.046 CBM | 10.5 kg
+- 02-02: 8x8 in Hinged Sugarcane Bagasse Clamshell (1-Comp / 3-Comp) | 200 pcs/ctn | 0.041 CBM | 8.4 kg
+- 02-03: 9x9 in (23x23x8cm) Heavy-Duty Bagasse Clamshell (1-Comp / 3-Comp, 120°C) | 200 pcs/ctn | 0.045 CBM | 9.2 kg
+- 02-04: 1000ml Rectangular Molded Sugarcane Meal Tray (223x160x50mm) | 300 pcs/ctn | 0.033 CBM | 9.6 kg
+- 02-05: 750ml (25oz) Kraft Paper Salad Bowl (300g+32g PLA/PE, 150mm Rim) | 300 pcs/ctn | 0.080 CBM | 7.4 kg
+- 02-06: 1000ml (32oz) Kraft Paper Salad & Hot Soup Bowl (150x75mm) | 300 pcs/ctn | 0.082 CBM | 8.1 kg
+- 03-01: 12oz (360ml) Crystal-Clear PET Cold Cup (90/98mm Rim, 50x20 Sleeves) | 1000 pcs/ctn | 0.072 CBM | 9.4 kg
+- 03-02: 16oz (500ml) Crystal-Clear PET / PLA Cold Cup (89/98mm Rim) | 1000 pcs/ctn | 0.091 CBM | 10.8 kg
+- 03-03: 24oz (700ml) Heavy-Wall Clear PET Cold Cup (98mm Rim) | 1000 pcs/ctn | 0.112 CBM | 13.6 kg
+- 03-04: 90mm / 98mm Clear PET Flat Strawless Sip & Dome Lids | 1000 pcs/ctn | 0.042 CBM | 3.8 kg
+- 03-05: 1000ml Rectangular Microwave PP Meal Box w/ Snap Lid (172x120x65mm) | 300 pcs/ctn | 0.057 CBM | 11.4 kg
+- 03-06: 2oz / 4oz Leak-Proof PP Sauce & Portion Deli Cup w/ Lid | 2000 pcs/ctn | 0.057 CBM | 9.8 kg
+- 04-01: Heavy-Duty Alu-Foil Drum & Bulk Barrier Liner (PET/AL 9/NY/PE, 140um) | 100 pcs/ctn | 0.055 CBM | 18.5 kg
+- 04-02: Food-Grade Virgin LDPE Inner Drum & Bag Liner (80um Antistatic) | 500 pcs/ctn | 0.042 CBM | 15.0 kg
+- 04-03: 25kg Multi-Wall Brown Kraft Paper Valve Bag w/ Food-Grade PE Inner Film | 100 pcs/ctn | 0.059 CBM | 19.5 kg
+- 04-04: 1kg / 5kg Heat-Seal Aluminum-Foil Lab Sample & Bulk Sub-Pack Pouch | 1000 pcs/ctn | 0.044 CBM | 16.0 kg
+- 04-05: 47L (25kg Cap) All-Fiber Kraft Drum w/ Metal Locking Ring (41x40cm, UN 1G) | 1 pcs/ctn | 0.066 CBM | 2.3 kg
+- 04-06: 1000kg Food-Grade FIBC Bulk Jumbo Bag w/ Foil/PE Barrier Inner Liner | 10 pcs/ctn | 0.095 CBM | 22.0 kg

@@ -103,7 +103,7 @@
   ];
 
   const DEFAULT_PRESET = { "01-02": 30, "02-03": 100, "03-02": 40, "01-04": 5 };
-  const BEVERAGE_40HQ_PRESET = { "02-03": 420, "02-06": 180, "03-02": 220, "03-04": 220, "03-05": 110 };
+  const BEVERAGE_40HQ_PRESET = { "02-03": 340, "02-06": 145, "03-02": 180, "03-04": 180, "03-05": 90 };
 
   const state = {
     bom: Object.assign({}, DEFAULT_PRESET),
@@ -606,7 +606,7 @@
       });
     }
     lines.push("");
-    lines.push(`TOTAL SUMMARY: ${totals.cartons} Cartons | ${totals.pieces.toLocaleString("en-US")} Pieces | ${totals.cbm.toFixed(2)} CBM | ${totals.mt.toFixed(2)} MT | Est. ${totals.pallets} Pallets`);
+    lines.push(`TOTAL SUMMARY: ${totals.cartons} Cartons | ${totals.pieces.toLocaleString("en-US")} Pieces | ${totals.cbm.toFixed(2)} CBM | ${totals.mt.toFixed(2)} MT | ${state.loadMode === "floor" ? "Floor-Loaded (0 Pallets)" : "Est. " + totals.pallets + " Pallets"}`);
     lines.push("Requested Dossier: FDA 21 CFR & EU 10/2011 DoC, Zero-PFAS & ASTM F88 Seal-Strength Reports.");
     return lines.join("\n");
   }
@@ -626,7 +626,7 @@
     }, { cartons: 0, pieces: 0, cbm: 0, kg: 0 });
 
     totals.mt = totals.kg / 1000;
-    totals.pallets = totals.cbm > 0 ? Math.max(1, Math.ceil(totals.cbm / 1.45)) : 0;
+    totals.pallets = (state.loadMode === "floor" || totals.cbm === 0) ? 0 : Math.max(1, Math.ceil(totals.cbm / 1.45));
 
     const setEl = (id, val) => {
       const el = document.getElementById(id);
