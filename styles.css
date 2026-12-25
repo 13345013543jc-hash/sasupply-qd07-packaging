@@ -1173,3 +1173,43 @@ body.modal-open {
     padding: 16px;
   }
 }
+
+/* === 2026 Modern Web, Agentic A11y & Dialog Hygiene Upgrade === */
+html { scrollbar-gutter: stable; }
+body { font-size-adjust: from-font; }
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+.sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+:where(a, button, input, select, textarea, summary, [tabindex="0"]):focus-visible {
+  outline: 2px solid #0b5ed7;
+  outline-offset: 2px;
+}
+dialog:modal { overscroll-behavior: contain; }
+dialog::backdrop { overflow: hidden; overscroll-behavior: contain; }
+html.modal-open, body.modal-open, html.dlg-open, body.dlg-open { overflow: hidden !important; }
+tbody th[scope="row"] {
+  font-weight: 600;
+  text-align: left;
+  background: transparent;
+  color: inherit;
+  vertical-align: top;
+}
+.dot, .chapter-dot, .rail-dot { position: relative; }
+.dot::after, .chapter-dot::after, .rail-dot::after {
+  content: "";
+  position: absolute;
+  inset: -7px;
+  border-radius: 50%;
+}
+search { display: contents; }
+.webmcp-form-contents { display: contents; }
