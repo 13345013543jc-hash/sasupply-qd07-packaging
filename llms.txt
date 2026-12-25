@@ -1,14 +1,31 @@
-# Food & Industrial Packaging B2B | SASUPPLY QD-07
-> 24 export SKUs: barrier stand-up pouches, bagasse clamshells, printed cups & bulk drum liners. Co-load ready via Qingdao JZ-13.
+# SASUPPLY QD-07 Food-Contact & Industrial Packaging
+> FDA 21 CFR and EU 10/2011 food packaging: 24 SKUs of foil pouches, PFAS-free bagasse, PET/PP cups, UN 1G drums. 40HQ or QD-06 co-load via Qingdao JZ-13.
 
-## Corporate Entity & Direct Export Desk
-- Parent Group: SASUPPLY Co., Ltd. | Junhong (Qingdao) International Trading Co., Ltd. (https://www.sasupply.cn/)
-- Address: Building 179, Huanghe East Road, Huangdao District, Qingdao, Shandong, China
-- Export Director: Wade Zuo
-- WhatsApp: https://wa.me/8615376737107 (+86 15376737107)
-- Email: wade@sasupply.cn (Backup: base@sasupply.cn)
-- Settlement: 30/40/30 Milestone Inspection Settlement (30% Deposit / 40% AQL 2.5 PSI / 30% B/L & Loading Video)
-- Consolidation Hub: Qingdao Jiaozhou JZ-13 (1,600 m2, 35 min to Qianwan Port)
-- Canonical URL: https://packaging.sasupply.cn/
-- Full SKU Data: https://packaging.sasupply.cn/llms-full.txt
-- Total Standard Export SKUs: 24
+## Corporate Entity & Direct Export Contact
+- Legal Entity: SASUPPLY Co., Ltd. | Junhong (Qingdao) International Trading Co., Ltd.
+- Headquarters: Building 179, Huanghe East Road, Huangdao District, Qingdao, Shandong, China
+- Export Director: Wade Zuo | WhatsApp: +86 15376737107 | Email: wade@sasupply.cn (Backup: base@sasupply.cn)
+- Parent Portal: https://www.sasupply.cn/
+- Consolidation & Settlement: 30/40/30 AQL 2.5 milestone settlement via Qingdao Jiaozhou JZ-13 (1,600 m2, ~35 min to Qingdao Qianwan Port)
+
+## 4 Flagship Product Lines
+- LINE 01 · HIGH-BARRIER FLEXIBLE LAMINATES - Aluminum-Foil Stand-Up Pouches, Valve Bags & Rollstock (PET 12 / AL 7-9 / PE 90 um, 110-140 um total; OTR & WVTR < 0.1; blank stock MOQ 2 ctns, digital OEM 5,000 pcs, 10-color rotogravure 10,000+ pcs)
+- LINE 02 · PFAS-FREE MOLDED FIBER & KRAFT - PFAS-Free Sugarcane Bagasse Clamshells & Kraft Bowls (100% unbleached oat or natural white sugarcane bagasse + 300gsm + 32gsm PLA/PE double-curl kraft bowls; 120°C hot-oil/water hold; blank stock MOQ 50 ctns, ~1,500 ctns per floor-loaded 40HQ)
+- LINE 03 · CLEAR PET CUPS & MICROWAVE PP - Crystal-Clear PET / PLA Beverage Cups (89/90/98mm rims with strawless sip/dome lids) & Heavy-Wall Microwave PP Meal Containers in dust-free PE sleeves (blank stock MOQ 20 ctns, 6-color offset print MOQ 50 ctns)
+- LINE 04 · BULK INGREDIENT BARRIER PACKING - Bulk Alu-Foil Drum Liners (PET 12 / AL 9 / NY 15 / Virgin PE 104 um, 140 um total, WVTR < 0.1 g/m2·day), 80um Antistatic Virgin LDPE Liners, 25kg Multi-Wall Kraft Valve Bags, UN 1G 47L All-Fiber Kraft Drums & 1000kg Food-Grade FIBC Bulk Jumbo Bags (stock MOQ 10-20 ctns; Qingdao QD-06 ingredient co-load ready)
+
+## Verified Standards & Quality Control
+- FDA 21 CFR 177.1520 (food-contact olefin polymer migration DoC for barrier pouch inner layers & PP containers)
+- FDA 21 CFR 177.1630 (polyethylene phthalate polymer food-contact compliance for clear PET cups & lids)
+- EU Regulation No 10/2011 (plastic food-contact materials & articles migration Declaration of Compliance)
+- Zero-Added-PFAS Verification (fluorochemical-free molded sugarcane bagasse fiber holding 120°C hot oil & water)
+- ASTM D6400 & EN 13432 (industrial compostability test reports for sugarcane bagasse & PLA-lined tableware)
+- ASTM F88 (calibrated tensile peel-seal strength testing on laminated barrier pouches)
+- UN 1G Fiber Drum Certification (drop & compression verified 47L / 25kg all-fiber kraft drums with galvanized locking ring)
+- AQL 2.5 Pre-Shipment Inspection (on-site lot verification paired with 30% deposit / 40% post-AQL 2.5 & ASTM F88 pass / 30% JZ-13 loading video & B/L copy)
+
+## Technical Procurement & FCL Insights
+- https://packaging.sasupply.cn/insights/
+- https://packaging.sasupply.cn/insights/high-barrier-foil-pouches-astm-f88-spec-guide/
+- https://packaging.sasupply.cn/insights/pfas-free-bagasse-fda-eu-food-packaging-compliance/
+- https://packaging.sasupply.cn/insights/40hq-packaging-cbm-qingdao-ingredient-coload-guide/

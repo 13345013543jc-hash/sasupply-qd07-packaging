@@ -1,9 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://packaging.sasupply.cn/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://packaging.sasupply.cn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://packaging.sasupply.cn/"/>
+  </url>
+  <url>
+    <loc>https://packaging.sasupply.cn/insights/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://packaging.sasupply.cn/insights/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://packaging.sasupply.cn/insights/"/>
+  </url>
+  <url>
+    <loc>https://packaging.sasupply.cn/insights/high-barrier-foil-pouches-astm-f88-spec-guide/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://packaging.sasupply.cn/insights/high-barrier-foil-pouches-astm-f88-spec-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://packaging.sasupply.cn/insights/high-barrier-foil-pouches-astm-f88-spec-guide/"/>
+  </url>
+  <url>
+    <loc>https://packaging.sasupply.cn/insights/pfas-free-bagasse-fda-eu-food-packaging-compliance/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://packaging.sasupply.cn/insights/pfas-free-bagasse-fda-eu-food-packaging-compliance/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://packaging.sasupply.cn/insights/pfas-free-bagasse-fda-eu-food-packaging-compliance/"/>
+  </url>
+  <url>
+    <loc>https://packaging.sasupply.cn/insights/40hq-packaging-cbm-qingdao-ingredient-coload-guide/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://packaging.sasupply.cn/insights/40hq-packaging-cbm-qingdao-ingredient-coload-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://packaging.sasupply.cn/insights/40hq-packaging-cbm-qingdao-ingredient-coload-guide/"/>
   </url>
 </urlset>
