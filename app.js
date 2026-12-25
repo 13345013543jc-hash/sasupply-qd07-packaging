@@ -588,7 +588,7 @@
   function buildPlainTextRfq(totals, entries) {
     const lines = [
       "SASUPPLY QD-07 FOOD-CONTACT PACKAGING RFQ",
-      "Supplier Entity: SASUPPLY Co., Ltd. | Junhong (Qingdao) International Trading Co., Ltd.",
+      "Supplier Entity: SASUPPLY Co., Ltd. | Qingdao Huicai Supply Co., Ltd.",
       "Trade Terms: " + state.incoterm,
       "Load Mode: " + (state.loadMode === "floor" ? "Floor-Loaded Max Cube (68.0 CBM / 40HQ)" : "Cleanroom Palletized (58.5 CBM / 40HQ)"),
       "QD-06 Ingredient Co-Load: " + (state.coLoadQD06 ? "Yes (Qingdao Port Consolidation)" : "Standalone Packaging Shipment"),
